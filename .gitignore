@@ -1,0 +1,20 @@
+.claude/
+__pycache__/
+*.pyc
+*.docx
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.log
+*.tlog/
+x64/
+Debug/
+Release/
